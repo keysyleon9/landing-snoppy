@@ -1,0 +1,92 @@
+body{
+    background-color: #fff5f8;
+    padding-top:70px;
+}
+
+.navbar-brand{
+    color:#e6396f !important;
+}
+
+.btn-danger{
+    background-color:#e6398a;
+    border-color:#e6398a;
+}
+
+.btn-danger:hover{
+    background-color:#c82f78;
+    border-color:#c82f78;
+}
+
+h1, h2{
+    color:#e6398a;
+}
+
+.carousel-caption{
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.carousel-caption h1,
+.carousel-caption h2,
+.carousel-caption p{
+    color: #3d2b34;
+}
+
+.card{
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card-title{
+    color:#e6398a;
+    font-weight:bold;
+}
+
+.card-img-top{
+    height:300px;
+    object-fit:contain;
+    padding:20px;
+}
+.accordion-button{
+    background-color:#ffd9eb;
+    color:#e6398a;
+    font-weight:bold;
+}
+
+.accordion-button:not(.collapsed){
+    background-color:#ffc2df;
+    color:#c82f78;
+}
+
+.accordion-body{
+    background-color:#fff;
+}
+form{
+    background-color:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 4px 12px rgba(0,0,0,0.15);
+    max-width:700px;
+    margin:auto;
+}
+
+.form-label{
+    color:#c82f78;
+    font-weight:bold;
+}
+
+.form-control,
+.form-select{
+    border-radius:15px;
+}
+.carousel-item img{
+    height:600px;
+    object-fit:cover;
+}
